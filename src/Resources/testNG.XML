@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+
+<suite name="TutorialsNinja">
+    <listeners>
+        <listener class-name="comOpenCartQAListeners.MyListeners"></listener>
+    </listeners>
+
+    <test  name="LoginTests">
+        <classes>
+            <class name="comOpenCartQATests.LoginTest"/>
+        </classes>
+    </test>
+
+    <test  name="RegisterTests">
+        <classes>
+            <class name="comOpenCartQATests.RegisterTest"/>
+        </classes>
+    </test>
+
+    <test  name="SearchTests">
+        <classes>
+            <class name="comOpenCartQATests.SearchTest"/>
+        </classes>
+    </test>
+
+</suite>
